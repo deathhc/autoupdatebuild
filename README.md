@@ -1,4 +1,4 @@
-# Native App Auto-Update & GitHub Release Plugin
+# AutoUpdateBuild — Native App Auto-Update & GitHub Release Plugin
 
 Antigravity global plugin that automatically ensures every **Android** and **Windows native** application you create includes:
 
@@ -15,16 +15,16 @@ Clone directly into your Antigravity global plugins directory:
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/deathhc/native-app-autoupdate.git "$HOME\.gemini\config\plugins\native-app-autoupdate"
+git clone https://github.com/deathhc/autoupdatebuild.git "$HOME\.gemini\config\plugins\autoupdatebuild"
 ```
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/deathhc/native-app-autoupdate.git "$HOME/.gemini/config/plugins/native-app-autoupdate"
+git clone https://github.com/deathhc/autoupdatebuild.git "$HOME/.gemini/config/plugins/autoupdatebuild"
 ```
 
 ## Updating
 
 ```powershell
-git -C "$HOME\.gemini\config\plugins\native-app-autoupdate" pull
+git -C "$HOME\.gemini\config\plugins\autoupdatebuild" pull
 ```

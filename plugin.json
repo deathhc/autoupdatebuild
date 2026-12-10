@@ -1,13 +1,13 @@
 {
-  "name": "native-app-autoupdate",
-  "displayName": "Native App Auto-Update & GitHub Release",
+  "name": "autoupdatebuild",
+  "displayName": "AutoUpdateBuild (Android & Windows Native)",
   "version": "1.0.0",
   "description": "Automatically equips every Android and Windows native app with GitHub Releases auto-update, update.json fallback, GitHub repository setup, and CI/CD release workflows.",
   "author": {
     "name": "deathhc",
     "url": "https://github.com/deathhc"
   },
-  "repository": "https://github.com/deathhc/native-app-autoupdate",
+  "repository": "https://github.com/deathhc/autoupdatebuild",
   "suggestedPrompts": [
     "Buat aplikasi Android baru dengan fitur auto-update GitHub Releases",
     "Buat aplikasi Windows native (.NET WPF) baru lengkap dengan auto-update dan GitHub Actions",
